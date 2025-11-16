@@ -1,0 +1,11 @@
+-------------------------------------------------------------------------------
+Test set: cn.lanqiao.springboot3.ApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.942 s <<< FAILURE! - in cn.lanqiao.springboot3.ApplicationTests
+datasourceTest  Time elapsed: 0.004 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext for [WebMergedContextConfiguration@abad89c testClass = cn.lanqiao.springboot3.ApplicationTests, locations = [], classes = [cn.lanqiao.springboot3.Application], contextInitializerClasses = [], activeProfiles = [], propertySourceLocations = [], propertySourceProperties = ["org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@3ba987b8, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@72035809, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@0, org.springframework.boot.test.web.client.TestRestTemplateContextCustomizer@5386659f, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@9da1, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@0, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizerFactory$Customizer@73eb439a, org.springframework.boot.test.context.SpringBootTestAnnotation@fbda2a7b], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'agentController': Injection of resource dependencies failed
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'koogAgentService': Invocation of init method failed
+Caused by: java.lang.NoClassDefFoundError: org/apache/hc/client5/http/ssl/HostnameVerificationPolicy
+Caused by: java.lang.ClassNotFoundException: org.apache.hc.client5.http.ssl.HostnameVerificationPolicy
+
